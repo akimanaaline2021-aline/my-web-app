@@ -16,8 +16,8 @@
     "url": "https://github.com/akimanaaline2021-aline/my-web-app/issues"
   },
   "homepage": "https://github.com/akimanaaline2021-aline/my-web-app#readme",
-  "description": "",
   "dependencies": {
     "express": "^5.1.0"
-  }
+  },
+  "description": ""
 }
